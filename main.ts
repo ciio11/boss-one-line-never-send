@@ -1,4 +1,5 @@
-// One line to your boss you'd never send.
+// One line to your boss you'd never send: the Friday 5:58 p.m.
+// "quick question" that annexed the whole weekend.
 // Running this program writes the line to /output/entry.txt, which is
 // the file the bounty judges read. MAKEFUN_OUTPUT_DIR stands in for
 // /output when running outside the grader.
